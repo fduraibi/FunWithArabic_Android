@@ -119,7 +119,7 @@
         android:textIsSelectable="false"
         android:textSize="40sp" />
 
-    <android.support.percent.PercentFrameLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+    <androidx.percentlayout.widget.PercentFrameLayout xmlns:app="http://schemas.android.com/apk/res-auto"
         android:id="@+id/btnFrame"
         android:layout_width="match_parent"
         android:layout_height="fill_parent"
@@ -209,7 +209,7 @@
             ShapedButton:color="#686868"
             ShapedButton:normalBackground="@drawable/question_right_button_white_normal"
             ShapedButton:pressedBackground="@drawable/question_right_button_white_pressed" />
-    </android.support.percent.PercentFrameLayout>
+    </androidx.percentlayout.widget.PercentFrameLayout>
 
     <ImageButton
         android:id="@+id/btnResult"

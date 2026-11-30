@@ -15,7 +15,7 @@
     android:orientation="vertical"
     android:padding="0dp">
 
-    <android.support.percent.PercentFrameLayout
+    <androidx.percentlayout.widget.PercentFrameLayout
         xmlns:app="http://schemas.android.com/apk/res-auto"
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -97,7 +97,7 @@
             android:onClick="buttonsOnClick"
             android:layout_gravity="right|center_vertical" />
 
-    </android.support.percent.PercentFrameLayout>
+    </androidx.percentlayout.widget.PercentFrameLayout>
 
 
     <FrameLayout
